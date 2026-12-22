@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "99c2f0f32ebe4b4dc94b49252e313f16f742ce8c8f7e928ec3c93c16daf47d87",
-      "source": {
-        "revision": "13a39eed7c86b2054f47354c450bfcf82338d7a9",
-        "path": "README.md",
-        "sha256": "861bd41be101f3afd53939813910ff2739953d55e956d08da1b4ae538517f000",
-        "authors": [
-          "George E. Andrews",
-          "Mohamed El Bachraoui"
-        ],
-        "locator": "Page 12, Section 6, Remark 2",
-        "prior_credit": "Liuquan Wang proved in 2021 that the coefficients of omega with odd index are even and that the coefficient with index two n is odd exactly when three n plus one is a square, which already excludes eventual periodicity modulo two. George E. Andrews and Mohamed El Bachraoui give another proof in Corollary 3 of the selected edition. It compares the series modulo two with a partial theta series whose nonzero coefficients have unbounded gaps, using the representation of K. Banerjee, K. Bringmann and W. J. Keith recalled in equations 1.5 to 1.8."
-      },
       "reading": {
         "en": {
           "statement": "Let $\\omega(q)=\\sum_{n\\ge0}\\frac{q^{2n(n+1)}}{(q;q^2)_{n+1}^2}$ be Ramanujan's third-order mock theta function and write $q\\,\\omega(q)=\\sum_{n\\ge0}a(n)q^n$. The sequence $a(n)$ is not eventually periodic modulo $2$: there are no integers $T\\ge1$ and $N_0\\ge0$ such that $a(n+T)\\equiv a(n)\\pmod 2$ for all $n\\ge N_0$.",
@@ -36,7 +23,44 @@
           "title": "拉马努金模拟 theta 函数 omega 的系数模二不是最终周期的",
           "value": "该命题表明这一模拟 theta 函数系数的奇偶性永远不会进入重复模式，即同一节中猜想在素数二时的情形。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The claim concerns the modulus two only. Every period of at least one and every starting index are ruled out.",
+        "correspondence": {
+          "conclusion": "The coefficients of q times the mock theta function omega are not eventually periodic modulo two.",
+          "correspondence": "The finite sum over n up to N gives the full coefficient of degree N of omega, since the summand of index n starts at degree two n times n plus one. EventuallyPeriodicMod matches the definition of eventual periodicity in the edition, and its negation for the modulus two is the nonperiodicity of Corollary 3.",
+          "definitions": "minusPoch 1 m is the product of the factors one minus q to the odd powers from one to two m minus one. omegaTerm n multiplies q to the power two n times n plus one by the square of the inverse of minusPoch 1 of n plus one. mockOmega adds these summands coefficient by coefficient, and qOmegaCoeff m is the coefficient of degree m of q times mockOmega. EventuallyPeriodicMod a m holds when some period of at least one and some starting index make every later term congruent modulo m to the term one period later.",
+          "hypotheses": "No hypotheses.",
+          "reviewer": "site-review-BJdg3Oi0pIbXefllS0Cm7Ql3W1GNxHL70pwX3rH2nB0",
+          "scope": "The modulus two.",
+          "source_statement": "Page 12, Section 6, Remark 2: Corollary 3 proves nonperiodicity of qω(q) modulo 2."
+        },
+        "dependencies": "Mathlib with file-scope definitions of finite q-Pochhammer products, the inverse of a power series whose coefficient of degree zero is one, Ramanujan's mock theta function omega, the limit series C of the two-color partition series, the signed series with a parameter, the least common multiple of the first odd numbers and eventual periodicity modulo an integer.",
+        "domains": "Coefficients are integers indexed by natural numbers, and congruences are taken in the integers.",
+        "evidence": {
+          "audit_sha256": "20a595417460c4d214607f2911cf4ac018a2397574d8d6f9d3e6bf1010052602",
+          "owner_pull_request": 1,
+          "proposal_sha256": "02d72c00863ddf0e6e9764ca15ceaa1f6331e702009a028858bb9f47cafbfc03"
+        },
+        "nonvacuity": "The statement has no hypotheses and asserts the absence of any eventual period modulo two.",
+        "preparer": "site-publication-13a39eed7c86b2054f47354c450bfcf82338d7a9",
+        "reviewer": "site-review-BJdg3Oi0pIbXefllS0Cm7Ql3W1GNxHL70pwX3rH2nB0",
+        "source_sha256": "861bd41be101f3afd53939813910ff2739953d55e956d08da1b4ae538517f000",
+        "target_digest": "99c2f0f32ebe4b4dc94b49252e313f16f742ce8c8f7e928ec3c93c16daf47d87"
+      },
+      "source": {
+        "authors": [
+          "George E. Andrews",
+          "Mohamed El Bachraoui"
+        ],
+        "locator": "Page 12, Section 6, Remark 2",
+        "path": "README.md",
+        "prior_credit": "Liuquan Wang proved in 2021 that the coefficients of omega with odd index are even and that the coefficient with index two n is odd exactly when three n plus one is a square, which already excludes eventual periodicity modulo two. George E. Andrews and Mohamed El Bachraoui give another proof in Corollary 3 of the selected edition. It compares the series modulo two with a partial theta series whose nonzero coefficients have unbounded gaps, using the representation of K. Banerjee, K. Bringmann and W. J. Keith recalled in equations 1.5 to 1.8.",
+        "revision": "13a39eed7c86b2054f47354c450bfcf82338d7a9",
+        "sha256": "861bd41be101f3afd53939813910ff2739953d55e956d08da1b4ae538517f000"
+      },
+      "state": "ready",
+      "target_digest": "99c2f0f32ebe4b4dc94b49252e313f16f742ce8c8f7e928ec3c93c16daf47d87"
     }
   }
 }
