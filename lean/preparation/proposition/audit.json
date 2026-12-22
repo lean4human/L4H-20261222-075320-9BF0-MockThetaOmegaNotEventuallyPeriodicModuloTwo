@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At degree zero the exterior monomial in the partition and shifted mock theta series ensures coefficient zero. Low positive degrees and all natural indices remain included in the formula.",
+      "clause": "source-claim",
+      "conclusion": "The conclusion rules out every eventually repeating parity pattern. It thereby includes periods that might first appear after arbitrarily large finite initial segments.",
+      "definitions": "The integer power series factors have positive exponents. All denominator factors have constant coefficient one so the inverse computed using the unit one is the genuine inverse. Truncating factors beyond the desired degree does not alter that coefficient.",
+      "dependencies": "The frozen exact input compiled warning-free with Lean 4.35.0 and Mathlib at trust zero. The dependency on Mathlib PowerSeries inverse is justified by the unit constant coefficient of every denominator.",
+      "hypotheses": "Every degree is allowed including zero, and all sums range over natural indices. Terms with initial degree exceeding the desired coefficient contribute zero; the finite-coordinate definitions retain all remaining terms.",
+      "nonvacuity": "The defining power series have actual integer coefficients obtained from products and inverses with unit constant. The coefficient of degree one of each of the three relevant series is one, as checked independently.",
+      "quantifiers": "The target negates the existence of a positive natural period and a cutoff for the full shifted coefficient sequence modulo two. The period and cutoff are both arbitrary.",
+      "scope_and_credit": "The source explicitly credits Liuquan Wang for an earlier parity characterization and gives another proof of nonperiodicity in Corollary 3 and Section 5. The earlier citation is preserved.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "02d72c00863ddf0e6e9764ca15ceaa1f6331e702009a028858bb9f47cafbfc03",
+  "repository": "lean4human/L4H-20261222-075320-9BF0-MockThetaOmegaNotEventuallyPeriodicModuloTwo",
+  "reviewer_operation": "site-review-BJdg3Oi0pIbXefllS0Cm7Ql3W1GNxHL70pwX3rH2nB0",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Remark 2 restates the first nonperiodicity claim of Corollary 3 on page five. Section 5 proves it using stabilization, the mod-two comparison to the partial theta function and Theorem 5. Theorem 5 identifies both quadratic sequences of nonzero coefficients, which have values plus or minus one and gaps growing without bound, so their residues are not eventually periodic. The target uses exactly the omega formula and the correct exterior shift. The paper itself credits Liuquan Wang for the earlier parity characterization and provides a complete separate argument. The Wang article bibliographic metadata matches the citation; its full text was not independently obtained. The integer power series factors have positive exponents. All denominator factors have constant coefficient one so the inverse computed using the unit one is the genuine inverse. Truncating factors beyond the desired degree does not alter that coefficient. The conclusion rules out every eventually repeating parity pattern. It thereby includes periods that might first appear after arbitrarily large finite initial segments.",
+  "source_digest": "861bd41be101f3afd53939813910ff2739953d55e956d08da1b4ae538517f000",
+  "target_id": "proposition"
+}
